@@ -1,0 +1,153 @@
+/* my css file for the pet shop website */
+
+/* whole page */
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+/*image main*/
+.center {
+  display: block;
+  text-align: center;
+  width: 50%;
+}
+
+/* header */
+header {
+    background-color: #002167;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+header img {
+    width: 60px;
+}
+
+header h1 {
+    margin: 5px;
+}
+
+/* navigation menu */
+nav {
+    background-color: #0061bc;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: orange;
+    color: black;
+}
+
+/* main part of the page */
+main {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #002167;
+    padding: 20px;
+}
+
+h2 {
+    color: #2e7d6b;
+}
+
+img {
+    max-width: 100%;
+}
+
+.big-image {
+    width: 400px;
+}
+
+/* pictures on home page and gallery */
+.photo {
+    display: inline-block;
+    width: 30%;
+    text-align: center;
+    margin: 5px;
+    vertical-align: top;
+}
+
+/* services */
+.service img {
+    width: 120px;
+}
+
+/* tables */
+table {
+    border: 1px solid rgb(255, 255, 255);
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid rgb(255, 255, 255);
+    padding: 6px;
+}
+
+th {
+    background-color: #0061bc;
+    color: white;
+}
+
+/* forms */
+form {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #005ba5;
+}
+
+input, select, textarea {
+    margin: 5px 0 10px 0;
+    padding: 5px;
+}
+
+input[type=text], input[type=email], input[type=password], input[type=tel], textarea {
+    width: 90%;
+}
+
+button {
+    background-color: orange;
+    border: none;
+    padding: 8px 20px;
+    font-size: 15px;
+}
+
+/* footer */
+footer {
+    background-color: #002167;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+footer a {
+    color: orange;
+}
+
+/* for phones */
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+        padding: 10px;
+    }
+    .photo {
+        width: 45%;
+    }
+    .big-image {
+        width: 100%;
+    }
+}

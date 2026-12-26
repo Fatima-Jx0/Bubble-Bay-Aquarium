@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register / Login - Bubbly Bay Aquarium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header>
+        <img src="https://media.istockphoto.com/id/1877743491/vector/bass-fish-emblem.jpg?s=170667a&w=0&k=20&c=WKii4Vqz5Ud_cib2M29qfsDTv8EaJrXH0aCAxvYd2Cs=" alt="logo">
+        <h1>Bubbly Bay Aquarium</h1>
+    </header>
+
+    <!-- navigation menu -->
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="register.html">Register / Login</a>
+    </nav>
+
+    <main>
+        <h2 style="color: #ffffff;">Register</h2>
+        <form action="#" method="post">
+            <label style="color: #ffffff;">Full Name:</label><br>
+            <input type="text" name="fullname"><br>
+
+            <label style="color: #ffffff;">Email:</label><br>
+            <input type="email" name="email"><br>
+
+            <label style="color: #ffffff;">Phone:</label><br>
+            <input type="tel" name="phone"><br>
+
+            <label style="color: #ffffff;">Password:</label><br>
+            <input type="password" name="password"><br>
+
+            <label style="color: #ffffff;">Gender:</label><br>
+            <input style="color: #ffffff;" type="radio" name="gender" value="male"> Male
+            <input  style="color: #ffffff;" type="radio" name="gender" value="female"> Female<br><br>
+
+            <label style="color: #ffffff;">Favourite pet:</label><br>
+            <select name="pet">
+                <option>Fish</option>
+                <option>Sharks</option>
+                <option>JellyFish</option>
+                <option>Turtles</option>
+                <option>Crustaceans</option>
+                <option>Octopus</option>
+            </select><br>
+
+            <input style="color: #ffffff;" type="checkbox" name="agree"> I agree to the terms<br><br>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <h2 style="color: #ffffff;">Login</h2>
+        <form action="#" method="post">
+            <label style="color: #ffffff;">Email:</label><br>
+            <input type="email" name="loginemail"><br>
+
+            <label style="color: #ffffff;">Password:</label><br>
+            <input type="password" name="loginpassword"><br>
+
+            <button type="submit">Login</button>
+        </form>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>Bubbly Bay Aquarium, 12 Garden Road, Islamabad</p>
+        <p><a href="home.html">Home</a> | <a href="contact.html">Contact Us</a></p>
+        <p>Made for ICT Assignment 3</p>
+    </footer>
+
+</body>
+</html>
